@@ -1,0 +1,25 @@
+{
+  "name": "product-filter-sort-system",
+  "version": "1.0.0",
+  "description": "Requirements:\r • Display 8 products from JavaScript array.\r • Filter by category dropdown.\r • Sort by price (Low to High).\r • Show 'No products found' state.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Quadwinner/Product-Filter-Sort-System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Quadwinner/Product-Filter-Sort-System/issues"
+  },
+  "homepage": "https://github.com/Quadwinner/Product-Filter-Sort-System#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
